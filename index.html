@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>DeepSleep for YouTube — drift off, videos stop</title>
+    <meta
+      name="description"
+      content="DeepSleep for YouTube is a chill sleep-timer experience for YouTube: set a timer, relax, and let playback pause when you do."
+    />
+    <meta name="theme-color" content="#060913" />
+    <meta property="og:title" content="DeepSleep for YouTube — drift off, videos stop" />
+    <meta
+      property="og:description"
+      content="A dark, chill sleep-timer experience for YouTube: set a timer, relax, and let playback pause when the night wins."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="bg" aria-hidden="true">
+      <div class="bg__aurora"></div>
+      <div class="bg__stars"></div>
+      <div class="bg__grain"></div>
+      <div class="bg__vignette"></div>
+    </div>
+
+    <header class="site-header" data-elevate>
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="DeepSleep home">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__name">DeepSleep</span>
+          <span class="brand__sub">for YouTube</span>
+        </a>
+
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span class="sr-only">Open menu</span>
+          <span class="nav__toggle-lines" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__links" id="nav-links">
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#faq">FAQ</a>
+          <a class="btn btn--ghost" href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero section">
+        <div class="container hero__grid">
+          <div class="hero__copy reveal">
+            <p class="kicker">Dark. Calm. Minimal.</p>
+            <h1>Set a sleep timer for YouTube.</h1>
+            <p class="lede">
+              Drift off to your favorite videos without waking up to a bright screen or endless autoplay.
+              DeepSleep helps you pick a timer and relax—playback pauses when the night wins.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer">
+                View on GitHub
+              </a>
+              <a class="btn btn--soft" href="#features">See features</a>
+            </div>
+            <div class="meta-row">
+              <div class="meta">
+                <span class="meta__label">Vibe</span>
+                <span class="meta__value">Chill, low-distraction UI</span>
+              </div>
+              <div class="meta">
+                <span class="meta__label">Focus</span>
+                <span class="meta__value">Sleep timer + gentle stop</span>
+              </div>
+              <div class="meta">
+                <span class="meta__label">Built</span>
+                <span class="meta__value">Open source</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero__preview reveal">
+            <img src="./assets/preview.png" alt="DeepSleep extension preview" class="hero__img" />
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2>Sleep-first features.</h2>
+            <p class="section__sub">
+              Designed for nighttime: soft contrast, quick controls, and a finish that respects your rest.
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="feature reveal">
+              <h3>Set a timer in seconds</h3>
+              <p>Pick a duration, start it, forget it. The UI stays out of the way while you unwind.</p>
+              <ul class="checklist">
+                <li>Preset modes for quick nights</li>
+                <li>Custom times when you need them</li>
+              </ul>
+            </article>
+
+            <article class="feature reveal">
+              <h3>Gentle stop</h3>
+              <p>Instead of a jarring cut, the experience aims for a calm end—then pauses playback.</p>
+              <ul class="checklist">
+                <li>Soft, low-drama finish</li>
+                <li>Helps prevent endless autoplay</li>
+              </ul>
+            </article>
+
+            <article class="feature reveal">
+              <h3>Chill by design</h3>
+              <p>Dark atmosphere, quiet motion, and readable type that won’t fight your circadian rhythm.</p>
+              <ul class="checklist">
+                <li>Low-glare visuals</li>
+                <li>Respects reduced-motion settings</li>
+              </ul>
+            </article>
+
+            <article class="feature reveal">
+              <h3>Open source</h3>
+              <p>Transparent code, easy to audit, and simple to contribute to—night-mode improvements welcome.</p>
+              <ul class="checklist">
+                <li>Browse the repo anytime</li>
+                <li>Make it yours with a fork</li>
+              </ul>
+            </article>
+
+            <article class="feature reveal">
+              <h3>Privacy-minded</h3>
+              <p>Built to do one thing well: manage a timer. No hype, no dashboards, no noise.</p>
+              <ul class="checklist">
+                <li>Minimal surface area</li>
+                <li>Focus stays on sleep</li>
+              </ul>
+            </article>
+
+            <article class="feature reveal">
+              <h3>Feels native</h3>
+              <p>Snappy interactions, subtle feedback, and a UI that looks at home in a dark YouTube session.</p>
+              <ul class="checklist">
+                <li>Keyboard-friendly controls</li>
+                <li>Small, tidy overlay</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="section section--alt">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2>How it works.</h2>
+            <p class="section__sub">A simple loop: set, relax, pause.</p>
+          </div>
+
+          <div class="steps">
+            <div class="step reveal">
+              <div class="step__num">01</div>
+              <h3>Open a YouTube video</h3>
+              <p>Start whatever helps you unwind—music, podcasts, long-form.</p>
+            </div>
+            <div class="step reveal">
+              <div class="step__num">02</div>
+              <h3>Choose your timer</h3>
+              <p>Select a preset or dial in a custom time. The UI stays minimal.</p>
+            </div>
+            <div class="step reveal">
+              <div class="step__num">03</div>
+              <h3>Let DeepSleep finish it</h3>
+              <p>When time’s up, playback pauses—so you don’t wake up to 3 a.m. autoplay.</p>
+            </div>
+          </div>
+
+          <div class="callout reveal">
+            <div class="callout__content">
+              <h3>Open source. Easy to tweak.</h3>
+              <p>Browse the code, review permissions, and shape the bedtime flow you want.</p>
+            </div>
+            <a class="btn btn--ghost" href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer">Open repo</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section section--alt">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2>FAQ</h2>
+            <p class="section__sub">Quick answers, no noise.</p>
+          </div>
+
+          <div class="faq">
+            <details class="faq__item reveal">
+              <summary>Is it free?</summary>
+              <p>It’s open source on GitHub, so you can use it, inspect it, and contribute.</p>
+            </details>
+            <details class="faq__item reveal">
+              <summary>Does it track me?</summary>
+              <p>
+                The project is open source—review the code and extension permissions in the repository.
+              </p>
+            </details>
+            <details class="faq__item reveal">
+              <summary>Will it work with autoplay?</summary>
+              <p>
+                The goal is simple: when the timer ends, playback pauses so you don’t roll into endless videos.
+              </p>
+            </details>
+            <details class="faq__item reveal">
+              <summary>Can I customize the timer presets?</summary>
+              <p>
+                If you want different presets or behaviors, it’s open source—fork it and tailor the flow.
+              </p>
+            </details>
+          </div>
+
+          <div class="final-cta reveal">
+            <div class="final-cta__copy">
+              <h3>Make YouTube bedtime-friendly.</h3>
+              <p>Grab the project, tweak the vibe, and ship your calmest night flow.</p>
+            </div>
+            <div class="final-cta__actions">
+              <a class="btn btn--primary" href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer">
+                Go to GitHub
+              </a>
+              <a class="btn btn--ghost" href="#top">Back to top</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <div class="brand brand--footer">
+            <span class="brand__mark" aria-hidden="true"></span>
+            <span class="brand__name">DeepSleep</span>
+            <span class="brand__sub">for YouTube</span>
+          </div>
+          <p class="footer__note">A dark, chill landing concept for an open-source safe sound experience.</p>
+        </div>
+        <div class="footer__links">
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+        <div class="footer__legal">
+          <p class="mono">© <span id="year"></span> DeepSleep</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
