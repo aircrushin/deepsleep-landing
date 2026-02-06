@@ -24,7 +24,7 @@ class I18n {
     const savedLang = localStorage.getItem('preferredLang');
     const browserLang = navigator.language.startsWith('zh') ? 'zh' : 'en';
 
-    this.currentLang = urlLang || savedLang || browserLang || 'en';
+    this.currentLang = urlLang || savedLang || 'en';
 
     // Validate language
     if (!this.availableLanguages.find(lang => lang.code === this.currentLang)) {
