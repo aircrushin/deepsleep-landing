@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "DeepSleep for YouTube — drift off, videos stop",
+    "description": "DeepSleep for YouTube is a chill sleep-timer experience for YouTube: set a timer, relax, and let playback pause when you do.",
+    "og_title": "DeepSleep for YouTube — drift off, videos stop",
+    "og_description": "A dark, chill sleep-timer experience for YouTube: set a timer, relax, and let playback pause when the night wins."
+  },
+  "nav": {
+    "brand_aria": "DeepSleep",
+    "features": "Features",
+    "how": "How it works",
+    "faq": "FAQ",
+    "github": "GitHub",
+    "menu_open": "Open menu",
+    "lang_switcher_aria": "Switch language",
+    "lang_aria": "Select language: English"
+  },
+  "skip_link": "Skip to content",
+  "hero": {
+    "kicker": "Dark. Calm. Minimal.",
+    "title": "Set a safe sound for YouTube.",
+    "lede": "Drift off to your favorite videos without waking up to a bright screen or endless autoplay. DeepSleep helps you pick a timer and relax—playback pauses when the night wins.",
+    "view_github": "View on GitHub",
+    "see_features": "See features",
+    "meta_vibe": "Vibe",
+    "meta_vibe_value": "Chill, low-distraction UI",
+    "meta_focus": "Focus",
+    "meta_focus_value": "Sleep timer + gentle stop",
+    "meta_built": "Built",
+    "meta_built_value": "Open source",
+    "preview_alt": "DeepSleep extension preview"
+  },
+  "features": {
+    "heading": "Sleep-first features.",
+    "subtitle": "Designed for nighttime: soft contrast, quick controls, and a finish that respects your rest.",
+    "timer_title": "Set a timer in seconds",
+    "timer_desc": "Pick a duration, start it, forget it. The UI stays out of the way while you unwind.",
+    "timer_checklist_1": "Preset modes for quick nights",
+    "timer_checklist_2": "Custom times when you need them",
+    "stop_title": "Gentle stop",
+    "stop_desc": "Instead of a jarring cut, the experience aims for a calm end—then pauses playback.",
+    "stop_checklist_1": "Soft, low-drama finish",
+    "stop_checklist_2": "Helps prevent endless autoplay",
+    "design_title": "Chill by design",
+    "design_desc": "Dark atmosphere, quiet motion, and readable type that won't fight your circadian rhythm.",
+    "design_checklist_1": "Low-glare visuals",
+    "design_checklist_2": "Respects reduced-motion settings",
+    "opensource_title": "Open source",
+    "opensource_desc": "Transparent code, easy to audit, and simple to contribute to—night-mode improvements welcome.",
+    "opensource_checklist_1": "Browse the repo anytime",
+    "opensource_checklist_2": "Make it yours with a fork",
+    "privacy_title": "Privacy-minded",
+    "privacy_desc": "Built to do one thing well: manage a timer. No hype, no dashboards, no noise.",
+    "privacy_checklist_1": "Minimal surface area",
+    "privacy_checklist_2": "Focus stays on sleep",
+    "native_title": "Feels native",
+    "native_desc": "Snappy interactions, subtle feedback, and a UI that looks at home in a dark YouTube session.",
+    "native_checklist_1": "Keyboard-friendly controls",
+    "native_checklist_2": "Small, tidy overlay"
+  },
+  "how": {
+    "heading": "How it works.",
+    "subtitle": "A simple loop: set, relax, pause.",
+    "step1_title": "Open a YouTube video",
+    "step1_desc": "Start whatever helps you unwind—music, podcasts, long-form.",
+    "step2_title": "Choose your timer",
+    "step2_desc": "Select a preset or dial in a custom time. The UI stays minimal.",
+    "step3_title": "Let DeepSleep finish it",
+    "step3_desc": "When time's up, playback pauses—so you don't wake up to 3 a.m. autoplay.",
+    "callout_title": "Open source. Easy to tweak.",
+    "callout_desc": "Browse the code, review permissions, and shape the bedtime flow you want.",
+    "callout_button": "Open repo"
+  },
+  "faq": {
+    "heading": "FAQ",
+    "subtitle": "Quick answers, no noise.",
+    "q1_question": "Is it free?",
+    "q1_answer": "It's open source on GitHub, so you can use it, inspect it, and contribute.",
+    "q2_question": "Does it track me?",
+    "q2_answer": "The project is open source—review the code and extension permissions in the repository.",
+    "q3_question": "Will it work with autoplay?",
+    "q3_answer": "The goal is simple: when the timer ends, playback pauses so you don't roll into endless videos.",
+    "q4_question": "Can I customize the timer presets?",
+    "q4_answer": "If you want different presets or behaviors, it's open source—fork it and tailor the flow."
+  },
+  "final_cta": {
+    "title": "Make YouTube bedtime-friendly.",
+    "desc": "Grab the project, tweak the vibe, and ship your calmest night flow.",
+    "github_button": "Go to GitHub",
+    "top_button": "Back to top"
+  },
+  "footer": {
+    "note": "A dark, chill open-source safe sound experience.",
+    "features": "Features",
+    "how": "How it works",
+    "faq": "FAQ",
+    "github": "GitHub",
+    "copyright": "© {year} DeepSleep"
+  }
+}

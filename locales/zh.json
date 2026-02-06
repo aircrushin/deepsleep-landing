@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "DeepSleep for YouTube — 安然入睡，视频停止",
+    "description": "DeepSleep for YouTube 是一款轻松的睡眠定时器体验：设置定时器，放松身心，让播放与您一同暂停。",
+    "og_title": "DeepSleep for YouTube — 安然入睡，视频停止",
+    "og_description": "一款黑暗、轻松的睡眠定时器体验：设置定时器，放松身心，让播放在夜深时暂停。"
+  },
+  "nav": {
+    "brand_aria": "DeepSleep",
+    "features": "功能特点",
+    "how": "使用方法",
+    "faq": "常见问题",
+    "github": "GitHub",
+    "menu_open": "打开菜单",
+    "lang_switcher_aria": "切换语言",
+    "lang_aria": "选择语言：中文"
+  },
+  "skip_link": "跳转到主要内容",
+  "hero": {
+    "kicker": "黑暗。平静。极简。",
+    "title": "为 YouTube 设置助眠声音。",
+    "lede": "在您最喜欢的视频中安然入睡，不再被明亮的屏幕或无限自动播放唤醒。DeepSleep 帮助您选择定时器并放松——当夜幕降临时播放会暂停。",
+    "view_github": "在 GitHub 上查看",
+    "see_features": "查看功能",
+    "meta_vibe": "氛围",
+    "meta_vibe_value": "轻松、低干扰界面",
+    "meta_focus": "专注",
+    "meta_focus_value": "睡眠定时器 + 温柔停止",
+    "meta_built": "构建",
+    "meta_built_value": "开源",
+    "preview_alt": "DeepSleep 扩展预览"
+  },
+  "features": {
+    "heading": "睡眠优先的功能。",
+    "subtitle": "专为夜间设计：柔和对比、快速控制，以及尊重您休息的完美收尾。",
+    "timer_title": "几秒钟设置定时器",
+    "timer_desc": "选择时长，启动，然后忘记。当您放松时，界面不会打扰您。",
+    "timer_checklist_1": "快速入睡的预设模式",
+    "timer_checklist_2": "需要时的自定义时间",
+    "stop_title": "温柔停止",
+    "stop_desc": "不是突兀的切断，而是以平静的结束为目标——然后暂停播放。",
+    "stop_checklist_1": "柔和、低调的收尾",
+    "stop_checklist_2": "帮助防止无限自动播放",
+    "design_title": "设计即轻松",
+    "design_desc": "黑暗氛围、安静动效，以及不会干扰您生物钟的可读字体。",
+    "design_checklist_1": "低眩目视觉效果",
+    "design_checklist_2": "尊重减少动效设置",
+    "opensource_title": "开源",
+    "opensource_desc": "透明的代码，易于审核，简单贡献——欢迎改进夜间模式。",
+    "opensource_checklist_1": "随时浏览代码库",
+    "opensource_checklist_2": "通过分页打造您的版本",
+    "privacy_title": "注重隐私",
+    "privacy_desc": "专注于做好一件事：管理定时器。没有炒作，没有仪表板，没有噪音。",
+    "privacy_checklist_1": "最小化攻击面",
+    "privacy_checklist_2": "专注于睡眠",
+    "native_title": "原生体验",
+    "native_desc": "流畅的交互、微妙的反馈，以及在黑暗 YouTube 会话中感觉自然的界面。",
+    "native_checklist_1": "友好的键盘控制",
+    "native_checklist_2": "小巧整洁的覆盖层"
+  },
+  "how": {
+    "heading": "使用方法。",
+    "subtitle": "简单循环：设置、放松、暂停。",
+    "step1_title": "打开 YouTube 视频",
+    "step1_desc": "播放任何帮助您放松的内容——音乐、播客、长视频。",
+    "step2_title": "选择您的定时器",
+    "step2_desc": "选择预设或拨入自定义时间。界面保持极简。",
+    "step3_title": "让 DeepSleep 完成它",
+    "step3_desc": "时间到时，播放会暂停——所以您不会在凌晨 3 点被自动播放吵醒。",
+    "callout_title": "开源。易于调整。",
+    "callout_desc": "浏览代码、检查权限，并打造您想要的睡前流程。",
+    "callout_button": "打开代码库"
+  },
+  "faq": {
+    "heading": "常见问题",
+    "subtitle": "快速解答，没有废话。",
+    "q1_question": "它是免费的吗？",
+    "q1_answer": "它在 GitHub 上开源，所以您可以使用、检查和贡献代码。",
+    "q2_question": "它会追踪我吗？",
+    "q2_answer": "该项目是开源的——您可以在代码库中查看代码和扩展权限。",
+    "q3_question": "它能与自动播放配合使用吗？",
+    "q3_answer": "目标很简单：当定时器结束时，播放会暂停，这样您就不会陷入无限视频。",
+    "q4_question": "我可以自定义定时器预设吗？",
+    "q4_answer": "如果您想要不同的预设或行为，它是开源的——您可以分页并定制流程。"
+  },
+  "final_cta": {
+    "title": "让 YouTube 变得适合睡前使用。",
+    "desc": "获取项目，调整氛围，发布您最平静的夜间流程。",
+    "github_button": "前往 GitHub",
+    "top_button": "返回顶部"
+  },
+  "footer": {
+    "note": "一款黑暗、轻松的开源助眠声音体验。",
+    "features": "功能特点",
+    "how": "使用方法",
+    "faq": "常见问题",
+    "github": "GitHub",
+    "copyright": "© {year} DeepSleep"
+  }
+}

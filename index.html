@@ -1,18 +1,20 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-i18n-lang>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
-    <title>DeepSleep for YouTube — drift off, videos stop</title>
+    <title data-i18n="meta.title">DeepSleep for YouTube — drift off, videos stop</title>
     <meta
       name="description"
+      data-i18n="meta.description"
       content="DeepSleep for YouTube is a chill sleep-timer experience for YouTube: set a timer, relax, and let playback pause when you do."
     />
     <meta name="theme-color" content="#060913" />
-    <meta property="og:title" content="DeepSleep for YouTube — drift off, videos stop" />
+    <meta property="og:title" data-i18n="meta.og_title" content="DeepSleep for YouTube — drift off, videos stop" />
     <meta
       property="og:description"
+      data-i18n="meta.og_description"
       content="A dark, chill sleep-timer experience for YouTube: set a timer, relax, and let playback pause when the night wins."
     />
     <meta property="og:type" content="website" />
@@ -20,7 +22,7 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main" data-i18n="skip_link">Skip to content</a>
 
     <div class="bg" aria-hidden="true">
       <div class="bg__aurora"></div>
@@ -31,22 +33,32 @@
 
     <header class="site-header" data-elevate>
       <nav class="nav">
-        <a class="brand" href="#top" aria-label="DeepSleep home">
-          <span class="brand__mark" aria-hidden="true"></span>
+        <a class="brand" href="#top" aria-label="DeepSleep" data-i18n="nav.brand_aria">
+          <img class="brand__icon" src="./assets/icon128.png" alt="" width="32" height="32" aria-hidden="true" />
           <span class="brand__name">DeepSleep</span>
-          <span class="brand__sub">for YouTube</span>
         </a>
 
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-          <span class="sr-only">Open menu</span>
+          <span class="sr-only" data-i18n="nav.menu_open">Open menu</span>
           <span class="nav__toggle-lines" aria-hidden="true"></span>
         </button>
 
         <div class="nav__links" id="nav-links">
-          <a href="#features">Features</a>
-          <a href="#how">How it works</a>
-          <a href="#faq">FAQ</a>
-          <a class="btn btn--ghost" href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer">
+          <a href="#features" data-i18n="nav.features">Features</a>
+          <a href="#how" data-i18n="nav.how">How it works</a>
+          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+
+          <div class="lang-switcher">
+            <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language" data-i18n="nav.lang_switcher_aria" aria-label="Switch language">
+              <span class="lang-toggle__current" id="lang-current">EN</span>
+            </button>
+            <div class="lang-menu" id="lang-menu" hidden>
+              <button class="lang-option" data-lang="en">English</button>
+              <button class="lang-option" data-lang="zh">中文</button>
+            </div>
+          </div>
+
+          <a class="btn btn--ghost" href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer" data-i18n="nav.github">
             GitHub
           </a>
         </div>
@@ -57,35 +69,35 @@
       <section id="top" class="hero section">
         <div class="container hero__grid">
           <div class="hero__copy reveal">
-            <p class="kicker">Dark. Calm. Minimal.</p>
-            <h1>Set a safe sound for YouTube.</h1>
-            <p class="lede">
+            <p class="kicker" data-i18n="hero.kicker">Dark. Calm. Minimal.</p>
+            <h1 data-i18n="hero.title">Set a safe sound for YouTube.</h1>
+            <p class="lede" data-i18n="hero.lede">
               Drift off to your favorite videos without waking up to a bright screen or endless autoplay.
               DeepSleep helps you pick a timer and relax—playback pauses when the night wins.
             </p>
             <div class="hero__cta">
-              <a class="btn btn--primary" href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer">
+              <a class="btn btn--primary" href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer" data-i18n="hero.view_github">
                 View on GitHub
               </a>
-              <a class="btn btn--soft" href="#features">See features</a>
+              <a class="btn btn--soft" href="#features" data-i18n="hero.see_features">See features</a>
             </div>
             <div class="meta-row">
               <div class="meta">
-                <span class="meta__label">Vibe</span>
-                <span class="meta__value">Chill, low-distraction UI</span>
+                <span class="meta__label" data-i18n="hero.meta_vibe">Vibe</span>
+                <span class="meta__value" data-i18n="hero.meta_vibe_value">Chill, low-distraction UI</span>
               </div>
               <div class="meta">
-                <span class="meta__label">Focus</span>
-                <span class="meta__value">Sleep timer + gentle stop</span>
+                <span class="meta__label" data-i18n="hero.meta_focus">Focus</span>
+                <span class="meta__value" data-i18n="hero.meta_focus_value">Sleep timer + gentle stop</span>
               </div>
               <div class="meta">
-                <span class="meta__label">Built</span>
-                <span class="meta__value">Open source</span>
+                <span class="meta__label" data-i18n="hero.meta_built">Built</span>
+                <span class="meta__value" data-i18n="hero.meta_built_value">Open source</span>
               </div>
             </div>
           </div>
           <div class="hero__preview reveal">
-            <img src="./assets/preview.png" alt="DeepSleep extension preview" class="hero__img" />
+            <img src="./assets/preview.png" alt="DeepSleep extension preview" data-i18n="hero.preview_alt" class="hero__img" />
           </div>
         </div>
       </section>
@@ -93,64 +105,64 @@
       <section id="features" class="section">
         <div class="container">
           <div class="section__head reveal">
-            <h2>Sleep-first features.</h2>
-            <p class="section__sub">
+            <h2 data-i18n="features.heading">Sleep-first features.</h2>
+            <p class="section__sub" data-i18n="features.subtitle">
               Designed for nighttime: soft contrast, quick controls, and a finish that respects your rest.
             </p>
           </div>
 
           <div class="grid grid--3">
             <article class="feature reveal">
-              <h3>Set a timer in seconds</h3>
-              <p>Pick a duration, start it, forget it. The UI stays out of the way while you unwind.</p>
+              <h3 data-i18n="features.timer_title">Set a timer in seconds</h3>
+              <p data-i18n="features.timer_desc">Pick a duration, start it, forget it. The UI stays out of the way while you unwind.</p>
               <ul class="checklist">
-                <li>Preset modes for quick nights</li>
-                <li>Custom times when you need them</li>
+                <li data-i18n="features.timer_checklist_1">Preset modes for quick nights</li>
+                <li data-i18n="features.timer_checklist_2">Custom times when you need them</li>
               </ul>
             </article>
 
             <article class="feature reveal">
-              <h3>Gentle stop</h3>
-              <p>Instead of a jarring cut, the experience aims for a calm end—then pauses playback.</p>
+              <h3 data-i18n="features.stop_title">Gentle stop</h3>
+              <p data-i18n="features.stop_desc">Instead of a jarring cut, the experience aims for a calm end—then pauses playback.</p>
               <ul class="checklist">
-                <li>Soft, low-drama finish</li>
-                <li>Helps prevent endless autoplay</li>
+                <li data-i18n="features.stop_checklist_1">Soft, low-drama finish</li>
+                <li data-i18n="features.stop_checklist_2">Helps prevent endless autoplay</li>
               </ul>
             </article>
 
             <article class="feature reveal">
-              <h3>Chill by design</h3>
-              <p>Dark atmosphere, quiet motion, and readable type that won’t fight your circadian rhythm.</p>
+              <h3 data-i18n="features.design_title">Chill by design</h3>
+              <p data-i18n="features.design_desc">Dark atmosphere, quiet motion, and readable type that won't fight your circadian rhythm.</p>
               <ul class="checklist">
-                <li>Low-glare visuals</li>
-                <li>Respects reduced-motion settings</li>
+                <li data-i18n="features.design_checklist_1">Low-glare visuals</li>
+                <li data-i18n="features.design_checklist_2">Respects reduced-motion settings</li>
               </ul>
             </article>
 
             <article class="feature reveal">
-              <h3>Open source</h3>
-              <p>Transparent code, easy to audit, and simple to contribute to—night-mode improvements welcome.</p>
+              <h3 data-i18n="features.opensource_title">Open source</h3>
+              <p data-i18n="features.opensource_desc">Transparent code, easy to audit, and simple to contribute to—night-mode improvements welcome.</p>
               <ul class="checklist">
-                <li>Browse the repo anytime</li>
-                <li>Make it yours with a fork</li>
+                <li data-i18n="features.opensource_checklist_1">Browse the repo anytime</li>
+                <li data-i18n="features.opensource_checklist_2">Make it yours with a fork</li>
               </ul>
             </article>
 
             <article class="feature reveal">
-              <h3>Privacy-minded</h3>
-              <p>Built to do one thing well: manage a timer. No hype, no dashboards, no noise.</p>
+              <h3 data-i18n="features.privacy_title">Privacy-minded</h3>
+              <p data-i18n="features.privacy_desc">Built to do one thing well: manage a timer. No hype, no dashboards, no noise.</p>
               <ul class="checklist">
-                <li>Minimal surface area</li>
-                <li>Focus stays on sleep</li>
+                <li data-i18n="features.privacy_checklist_1">Minimal surface area</li>
+                <li data-i18n="features.privacy_checklist_2">Focus stays on sleep</li>
               </ul>
             </article>
 
             <article class="feature reveal">
-              <h3>Feels native</h3>
-              <p>Snappy interactions, subtle feedback, and a UI that looks at home in a dark YouTube session.</p>
+              <h3 data-i18n="features.native_title">Feels native</h3>
+              <p data-i18n="features.native_desc">Snappy interactions, subtle feedback, and a UI that looks at home in a dark YouTube session.</p>
               <ul class="checklist">
-                <li>Keyboard-friendly controls</li>
-                <li>Small, tidy overlay</li>
+                <li data-i18n="features.native_checklist_1">Keyboard-friendly controls</li>
+                <li data-i18n="features.native_checklist_2">Small, tidy overlay</li>
               </ul>
             </article>
           </div>
@@ -160,34 +172,34 @@
       <section id="how" class="section section--alt">
         <div class="container">
           <div class="section__head reveal">
-            <h2>How it works.</h2>
-            <p class="section__sub">A simple loop: set, relax, pause.</p>
+            <h2 data-i18n="how.heading">How it works.</h2>
+            <p class="section__sub" data-i18n="how.subtitle">A simple loop: set, relax, pause.</p>
           </div>
 
           <div class="steps">
             <div class="step reveal">
               <div class="step__num">01</div>
-              <h3>Open a YouTube video</h3>
-              <p>Start whatever helps you unwind—music, podcasts, long-form.</p>
+              <h3 data-i18n="how.step1_title">Open a YouTube video</h3>
+              <p data-i18n="how.step1_desc">Start whatever helps you unwind—music, podcasts, long-form.</p>
             </div>
             <div class="step reveal">
               <div class="step__num">02</div>
-              <h3>Choose your timer</h3>
-              <p>Select a preset or dial in a custom time. The UI stays minimal.</p>
+              <h3 data-i18n="how.step2_title">Choose your timer</h3>
+              <p data-i18n="how.step2_desc">Select a preset or dial in a custom time. The UI stays minimal.</p>
             </div>
             <div class="step reveal">
               <div class="step__num">03</div>
-              <h3>Let DeepSleep finish it</h3>
-              <p>When time’s up, playback pauses—so you don’t wake up to 3 a.m. autoplay.</p>
+              <h3 data-i18n="how.step3_title">Let DeepSleep finish it</h3>
+              <p data-i18n="how.step3_desc">When time's up, playback pauses—so you don't wake up to 3 a.m. autoplay.</p>
             </div>
           </div>
 
           <div class="callout reveal">
             <div class="callout__content">
-              <h3>Open source. Easy to tweak.</h3>
-              <p>Browse the code, review permissions, and shape the bedtime flow you want.</p>
+              <h3 data-i18n="how.callout_title">Open source. Easy to tweak.</h3>
+              <p data-i18n="how.callout_desc">Browse the code, review permissions, and shape the bedtime flow you want.</p>
             </div>
-            <a class="btn btn--ghost" href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer">Open repo</a>
+            <a class="btn btn--ghost" href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer" data-i18n="how.callout_button">Open repo</a>
           </div>
         </div>
       </section>
@@ -195,45 +207,45 @@
       <section id="faq" class="section section--alt">
         <div class="container">
           <div class="section__head reveal">
-            <h2>FAQ</h2>
-            <p class="section__sub">Quick answers, no noise.</p>
+            <h2 data-i18n="faq.heading">FAQ</h2>
+            <p class="section__sub" data-i18n="faq.subtitle">Quick answers, no noise.</p>
           </div>
 
           <div class="faq">
             <details class="faq__item reveal">
-              <summary>Is it free?</summary>
-              <p>It’s open source on GitHub, so you can use it, inspect it, and contribute.</p>
+              <summary data-i18n="faq.q1_question">Is it free?</summary>
+              <p data-i18n="faq.q1_answer">It's open source on GitHub, so you can use it, inspect it, and contribute.</p>
             </details>
             <details class="faq__item reveal">
-              <summary>Does it track me?</summary>
-              <p>
+              <summary data-i18n="faq.q2_question">Does it track me?</summary>
+              <p data-i18n="faq.q2_answer">
                 The project is open source—review the code and extension permissions in the repository.
               </p>
             </details>
             <details class="faq__item reveal">
-              <summary>Will it work with autoplay?</summary>
-              <p>
-                The goal is simple: when the timer ends, playback pauses so you don’t roll into endless videos.
+              <summary data-i18n="faq.q3_question">Will it work with autoplay?</summary>
+              <p data-i18n="faq.q3_answer">
+                The goal is simple: when the timer ends, playback pauses so you don't roll into endless videos.
               </p>
             </details>
             <details class="faq__item reveal">
-              <summary>Can I customize the timer presets?</summary>
-              <p>
-                If you want different presets or behaviors, it’s open source—fork it and tailor the flow.
+              <summary data-i18n="faq.q4_question">Can I customize the timer presets?</summary>
+              <p data-i18n="faq.q4_answer">
+                If you want different presets or behaviors, it's open source—fork it and tailor the flow.
               </p>
             </details>
           </div>
 
           <div class="final-cta reveal">
             <div class="final-cta__copy">
-              <h3>Make YouTube bedtime-friendly.</h3>
-              <p>Grab the project, tweak the vibe, and ship your calmest night flow.</p>
+              <h3 data-i18n="final_cta.title">Make YouTube bedtime-friendly.</h3>
+              <p data-i18n="final_cta.desc">Grab the project, tweak the vibe, and ship your calmest night flow.</p>
             </div>
             <div class="final-cta__actions">
-              <a class="btn btn--primary" href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer">
+              <a class="btn btn--primary" href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer" data-i18n="final_cta.github_button">
                 Go to GitHub
               </a>
-              <a class="btn btn--ghost" href="#top">Back to top</a>
+              <a class="btn btn--ghost" href="#top" data-i18n="final_cta.top_button">Back to top</a>
             </div>
           </div>
         </div>
@@ -248,20 +260,21 @@
             <span class="brand__name">DeepSleep</span>
             <span class="brand__sub">for YouTube</span>
           </div>
-          <p class="footer__note">A dark, chill landing concept for an open-source safe sound experience.</p>
+          <p class="footer__note" data-i18n="footer.note">A dark, chill landing concept for an open-source safe sound experience.</p>
         </div>
         <div class="footer__links">
-          <a href="#features">Features</a>
-          <a href="#how">How it works</a>
-          <a href="#faq">FAQ</a>
-          <a href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="#features" data-i18n="footer.features">Features</a>
+          <a href="#how" data-i18n="footer.how">How it works</a>
+          <a href="#faq" data-i18n="footer.faq">FAQ</a>
+          <a href="https://github.com/aircrushin/deepsleep-for-youtube" target="_blank" rel="noreferrer" data-i18n="footer.github">GitHub</a>
         </div>
         <div class="footer__legal">
-          <p class="mono">© <span id="year"></span> DeepSleep</p>
+          <p class="mono" data-i18n="footer.copyright">© 2025 DeepSleep</p>
         </div>
       </div>
     </footer>
 
+    <script src="./i18n.js"></script>
     <script src="./script.js" defer></script>
   </body>
 </html>
